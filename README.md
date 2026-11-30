@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,577 · **Forks**: 383 · **Open issues**: 211 · **Contributors**: 63
+- **Stars**: 5,578 · **Forks**: 383 · **Open issues**: 211 · **Contributors**: 63
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 6 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 3 | 7 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 9 | 10 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 0 | 11 | 15 | 1 | 1 | 0 |
-| 360d | 2025-12-04 | 0 | 22 | 23 | 3 | 9 | 0 |
-| last720d | 2024-12-09 | 0 | 64 | 23 | 32 | 13 | 95 |
+| 30d | 2026-10-31 | 0 | 3 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 3 | 6 | 0 | 0 | 3 |
+| 90d | 2026-09-01 | 0 | 8 | 10 | 0 | 1 | 9 |
+| last180d | 2026-06-03 | 0 | 11 | 14 | 1 | 1 | 12 |
+| 360d | 2025-12-05 | 0 | 22 | 23 | 2 | 9 | 23 |
+| last720d | 2024-12-10 | 0 | 64 | 23 | 32 | 13 | 95 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bloaty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:19:34Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:29:56Z._
