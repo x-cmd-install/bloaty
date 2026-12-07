@@ -57,18 +57,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 3 | 6 | 0 | 0 | 3 |
-| 90d | 2026-09-07 | 0 | 7 | 9 | 0 | 1 | 6 |
-| last180d | 2026-06-09 | 0 | 11 | 14 | 0 | 1 | 12 |
-| 360d | 2025-12-11 | 0 | 19 | 23 | 2 | 8 | 22 |
-| last720d | 2024-12-16 | 0 | 64 | 23 | 32 | 13 | 95 |
+| 30d | 2026-11-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 3 | 6 | 0 | 0 | 3 |
+| 90d | 2026-09-08 | 0 | 7 | 9 | 0 | 1 | 6 |
+| last180d | 2026-06-10 | 0 | 11 | 14 | 0 | 1 | 12 |
+| 360d | 2025-12-12 | 0 | 19 | 23 | 2 | 8 | 22 |
+| last720d | 2024-12-17 | 0 | 64 | 23 | 32 | 13 | 95 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [bloaty-1.1.tar.bz2](https://github.com/google/bloaty/releases/download/v1.1/bloaty-1.1.tar.bz2) | 5.1 MiB | `other` |
+
+## Distribution status
+
+Reported by **52** distros on [repology.org](https://repology.org/project/bloaty). **40** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.1` | ✅ latest |
+| Homebrew | `1.1` | ✅ latest |
+| Fedora rawhide | `1.1` | ✅ latest |
+| Nix unstable | `1.1-unstable-2026-05-31` | ignored |
+| Void | `1.1` | ✅ latest |
+| Alpine edge | `1.1` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +92,4 @@ Install metadata for bloaty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:12:24Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:39:23Z._
