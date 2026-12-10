@@ -14,12 +14,12 @@ x install bloaty
 
 ## Code insight
 
-Total: **13,971** lines of code across **52** files in the top 5 languages.
+Total: **14,102** lines of code across **52** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 7,709 | 850 | 1,227 | 22 |
-| CHeader | 5,060 | 2,634 | 940 | 24 |
+| Cpp | 7,825 | 861 | 1,232 | 22 |
+| CHeader | 5,075 | 2,637 | 941 | 24 |
 | CMake | 504 | 22 | 56 | 1 |
 | Python | 439 | 24 | 85 | 3 |
 | Sh | 109 | 22 | 29 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1` (2020-05-24)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 5,582 · **Forks**: 384 · **Open issues**: 225 · **Contributors**: 67
+- **Stars**: 5,582 · **Forks**: 384 · **Open issues**: 232 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 270 · **Open PRs**: 17 · **Closed issues**: 178 · **Open issues**: 47 · **Commits**: 829
+- **Releases**: 2 · **Merged PRs**: 275 · **Open PRs**: 15 · **Closed issues**: 186 · **Open issues**: 46 · **Commits**: 841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 7 | 2 | 13 | 1 | 18 |
-| last60d | 2026-10-10 | 0 | 10 | 7 | 13 | 1 | 21 |
-| 90d | 2026-09-10 | 0 | 14 | 7 | 13 | 1 | 26 |
-| last180d | 2026-06-12 | 0 | 23 | 7 | 13 | 2 | 33 |
-| 360d | 2025-12-14 | 0 | 34 | 13 | 17 | 7 | 46 |
-| last720d | 2024-12-19 | 0 | 79 | 13 | 48 | 11 | 119 |
+| 30d | 2026-11-10 | 0 | 12 | 0 | 21 | 0 | 30 |
+| last60d | 2026-10-11 | 0 | 15 | 5 | 21 | 0 | 33 |
+| 90d | 2026-09-11 | 0 | 19 | 5 | 21 | 0 | 38 |
+| last180d | 2026-06-13 | 0 | 28 | 5 | 21 | 1 | 45 |
+| 360d | 2025-12-15 | 0 | 39 | 11 | 25 | 6 | 58 |
+| last720d | 2024-12-20 | 0 | 84 | 11 | 56 | 10 | 131 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bloaty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:25:44Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:47Z._
