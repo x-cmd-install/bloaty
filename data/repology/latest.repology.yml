@@ -37,6 +37,13 @@
     - cielesti@protonmail.com
   licenses:
     - Apache-2.0
+- repo: homebrew
+  srcname: bloaty
+  visiblename: bloaty
+  version: "1.1"
+  origversion: null
+  status: newest
+  summary: Size profiler for binaries
 - repo: alpine_3_20
   subrepo: community
   srcname: bloaty
@@ -150,18 +157,7 @@
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: 1.1-29
-  status: newest
-  summary: Size profiler for binaries
-  licenses:
-    - Apache-2.0
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: bloaty
-  binname: bloaty
-  visiblename: bloaty
-  version: "1.1"
-  origversion: 1.1-30
+  origversion: 1.1-33
   status: newest
   summary: Size profiler for binaries
   licenses:
@@ -184,7 +180,7 @@
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: 1.1-r11
+  origversion: 1.1-r12
   status: newest
   summary: Size profiler for binaries
   licenses:
@@ -369,13 +365,6 @@
 - repo: homebrew
   srcname: bloaty
   visiblename: bloaty
-  version: "1.1"
-  origversion: null
-  status: newest
-  summary: Size profiler for binaries
-- repo: homebrew
-  srcname: bloaty
-  visiblename: bloaty
   version: HEAD
   origversion: null
   status: rolling
@@ -493,7 +482,7 @@
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: 1.1-29
+  origversion: 1.1-31
   status: newest
   summary: Size profiler for binaries
   licenses:
@@ -504,7 +493,7 @@
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: 1.1-29
+  origversion: 1.1-33
   status: newest
   summary: Size profiler for binaries
   licenses:
@@ -515,7 +504,7 @@
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: 1.1-29
+  origversion: 1.1-33
   status: newest
   summary: Size profiler for binaries
   licenses:
@@ -632,13 +621,25 @@
     - APL
   categories:
     - extra/base
+- repo: vaur
+  srcname: bloaty-git
+  binname: bloaty-git
+  visiblename: bloaty-git
+  version: 1.1.r288.ge115514
+  origversion: 1.1.r288.ge115514-1
+  status: rolling
+  summary: A size profiler for binaries
+  maintainers:
+    - mark@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: bloaty
   binname: bloaty
   visiblename: bloaty
   version: "1.1"
-  origversion: "1.1_18"
+  origversion: "1.1_19"
   status: newest
   summary: 'Bloaty McBloatface: a size profiler for binaries'
   maintainers:
